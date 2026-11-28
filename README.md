@@ -90,13 +90,11 @@ The Power BI dashboard contains two pages:
 
 ## Dashboard Preview
 
-### Energy Intelligence
+![Dashboard Overview](images/dashboard_overview.png)
 
-![Energy Intelligence Dashboard](images/dashboard_overview.png)
+## Consumption Patterns
 
-### Consumption Patterns
-
-![Consumption Patterns Dashboard](images/consumption_patterns.png)
+![Consumption Patterns](images/consumption_patterns.png)
 
 ## Key Insights
 
