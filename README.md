@@ -88,14 +88,9 @@ The Power BI dashboard contains two pages:
 - Monthly Energy Consumption Trend
 - Monthly Electricity Consumption by Sub-metering
 
-## Dashboard Preview
+![Dashboard Overview](images/dashboard_overview.png.png)
 
-![Dashboard Overview](images/dashboard_overview.png)
-
-## Consumption Patterns
-
-![Consumption Patterns](images/consumption_patterns.png)
-
+![Consumption Patterns](images/consumption_patterns.png.png)
 ## Key Insights
 
 - Household electricity consumption varies across days and hours.
